@@ -1,0 +1,23 @@
+[
+    {
+        "email": "schantellk@gmail.com",
+        "name": "Schantell",
+        "password": "Knhigts123",
+        "balance": 0.0,
+        "transactions": []
+    },
+    {
+        "email": "mraigen@gmail.com",
+        "name": "Riedwaan",
+        "password": "Bl23jcgp@",
+        "balance": 0.0,
+        "transactions": []
+    },
+    {
+        "email": "jsoap@gmail.com",
+        "name": "Joe Soap",
+        "password": "P@ssw0rd12@",
+        "balance": 0.0,
+        "transactions": []
+    }
+]
